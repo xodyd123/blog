@@ -1,0 +1,98 @@
+@import "tailwindcss";
+@import './prism.css';
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+
+
+
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  border-color: var(--border-color);
+  font-family:'Pretendard',-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
+}
+
+html{
+  scrollbar-gutter: stable ;
+}
+
+.dark {
+  --background: #111827;
+  --foreground: #ededed;
+  
+  
+}
+
+.light{
+  --background: #ffffff;
+  --foreground: #171717;
+  
+}
+
+/* .custom-block{
+  border: 2px solid #333;
+  background-color: #f0f0f0;
+} */
+
+
+
+
+@media (min-width : 577px) {
+  .custom-hide {
+    display: none;
+  }
+}
+
+
+ @media (min-width : 577px) {
+  .custom-flex {
+    display: flex;
+    flex-direction: row;
+    
+    flex-grow: 1;
+    flex-shrink: 1;
+    justify-items: center;
+  } 
+
+  .custom-parent{
+    position:  relative;
+  }
+  .custom-block {
+    display: inline-block;
+  } 
+ 
+ }
+
+
+ @media (min-width : 1301px) {
+  .custom-flex {
+    display: flex;
+    flex-direction: row;
+    
+    flex-grow: 1;
+    flex-shrink: 1;
+    justify-items: center;
+  } 
+
+
+  .custom-block {
+    display: inline-block;
+  } 
+ 
+ }
+
+
+
+
+ .custom-font {
+  font-size: 21px;
+  font-weight: 600;
+ } 
+ 
+
+
